@@ -52,11 +52,11 @@
     "odin-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797210111,
-        "narHash": "sha256-ITrlG83hy2m6GK+jaGwQx7bmjQezoRo+MpD474nR9y4=",
+        "lastModified": 1797356008,
+        "narHash": "sha256-TocRcQU/cYvQ0Wd3Ol45IrNpS7UI1mH6/XH08RSXEw4=",
         "owner": "odin-lang",
         "repo": "Odin",
-        "rev": "62b013d561a9208addb02cadadc7ca2e68b91ab2",
+        "rev": "2c766ce6712a632019e7a22199e086927b0e581a",
         "type": "github"
       },
       "original": {
@@ -68,11 +68,11 @@
     "ols-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797202386,
-        "narHash": "sha256-N0uM2vlW4Jq+CsERB2ucdgCc2NHsAqTIPDqw4SBTJwo=",
+        "lastModified": 1797282002,
+        "narHash": "sha256-oDqM3Krs/TD+azT9qu1n+ANNrq8xN8HLnDxxBde7ZQg=",
         "owner": "DanielGavin",
         "repo": "ols",
-        "rev": "5c03d07fee4633b8e3040a8c6f0c9d5d9e3b8c8f",
+        "rev": "765a5b8de5af5e2beb3b5efe1f00453a83a2b85c",
         "type": "github"
       },
       "original": {
