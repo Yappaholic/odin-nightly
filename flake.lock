@@ -68,11 +68,11 @@
     "ols-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1798228837,
-        "narHash": "sha256-1KdwW+eIbl+3Fa9RhWWaGWO3s7OrQWqTgvX44ApI7vU=",
+        "lastModified": 1798446937,
+        "narHash": "sha256-xF15VTJYrSg56sdy1WA9l0QgeodLeKZepENq1T2kQBk=",
         "owner": "DanielGavin",
         "repo": "ols",
-        "rev": "15b4ebdc6ddb5de54e451f94a032e1c664fa3239",
+        "rev": "4814ac1318df0a6d12d087d73ff9da7ddfc28ec6",
         "type": "github"
       },
       "original": {
