@@ -52,11 +52,11 @@
     "odin-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1798725867,
-        "narHash": "sha256-CTXMYh91NK9zAkHnZ6kVWXRL4yq+JzM0AX0xCkmdWLc=",
+        "lastModified": 1798853755,
+        "narHash": "sha256-ytWGvHvCFIxfWEESoWEVq+lhKILEhay68i6JmfkTdA4=",
         "owner": "odin-lang",
         "repo": "Odin",
-        "rev": "f2facfbc6f516605536f55095a89045beefafc29",
+        "rev": "5c1a9a5c016ea322069daeb7b9abad2d3d412f08",
         "type": "github"
       },
       "original": {
